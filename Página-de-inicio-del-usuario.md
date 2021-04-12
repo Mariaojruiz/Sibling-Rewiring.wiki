@@ -1,4 +1,4 @@
-# Página de usuario
+# Página de inicio del usuario
 
 Una vez el usuario se ha registrado y ha entrado con sus datos correctamente, llegaremos a la siguiente pantalla. 
 
