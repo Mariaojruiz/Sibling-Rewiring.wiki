@@ -5,4 +5,4 @@ En esta página se encuentran dos cuadros donde se deberán introducir los datos
 
 ![](https://raw.githubusercontent.com/Mariaojruiz/Sibling-Rewiring/main/Documentaci%C3%B3n/Imagenes%20documentacion/_creacion_red.PNG)
 
-Así como el botón CONTINUAR, que nos llevará a una pantalla de selección del tipo de procesado de esta.
+Así como el botón [CONTINUAR](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Selecci%C3%B3n-tipo-procesado), que nos llevará a una pantalla de selección del tipo de procesado de esta.
