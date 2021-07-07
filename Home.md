@@ -13,7 +13,7 @@ Mostramos los apartados de la guía.
 - [Barra de navegación.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Barra-Navegaci%C3%B3n) 
 - [Login.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Login)
 - [Registro.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Registro)
-- Página de inicio de usuario. 
+- [Página de inicio de usuario.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/P%C3%A1gina-de-inicio-del-usuario)
 - [Selección de opción aleatoria o por fichero.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Comienza-a-reorganizar) 
    - [Pantalla aleatoria.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Creaci%C3%B3n-aleatoria-de-la-red)
    - [Pantalla de subida de fichero.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Creaci%C3%B3n-de-la-red-usando-fichero)
