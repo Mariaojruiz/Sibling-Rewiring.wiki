@@ -19,7 +19,7 @@ Mostramos los apartados de la guía.
 - [Selección de tipo de usuario.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Selecci%C3%B3n-tipo-procesado)
    - [Opciones avanzadas.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Opciones-avanzadas)
 - [Visualización de resultados.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Resultados)
-- Pantalla ver ejemplos.
+- [Pantalla ver ejemplos.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Visualizado-de-ejemplos)
 - [Pantalla descarga](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Descarga).
 
 [SIRE](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/SIRE) explicación. 
