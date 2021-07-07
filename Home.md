@@ -10,7 +10,7 @@ Mostramos los apartados de la guía.
 
 - Página de inicio. 
 - Sobre la app.
-- Barra de navegación. 
+- [Barra de navegación.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Barra-Navegaci%C3%B3n) 
 - Login.
 - Registro.
 - Página de inicio de usuario. 
