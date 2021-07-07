@@ -9,5 +9,5 @@ Estos **botones** son:
 - ### [Comienza a reorganizar](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Comienza-a-reorganizar): 
     tras pulsar este botón, podremos comenzar a trabajar con las posibles redes para solucionar el problema que planteemos. 
     Nos llevará a la pantalla de la selección del tipo de red (colegio) que vamos a utilizar. 
-- ### Visualiza redes: 
+- ### [Visualiza redes](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Visualiza-redes): 
     nos llevará a la página que nos muestre los resultados almacenados. 
