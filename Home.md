@@ -21,6 +21,6 @@ Mostramos los apartados de la guía.
    - Opciones avanzadas. 
 - Visualización de resultados. 
 - Pantalla ver ejemplos.
-- Pantalla descarga.
+- [Pantalla descarga](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Descarga).
 
 SIRE explicación. 
