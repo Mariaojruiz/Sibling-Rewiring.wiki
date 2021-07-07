@@ -10,7 +10,9 @@ Aparecen 5 espacios donde introducir texto.
 * Colegio - Introducir colegio del usuario. Campo opcional. 
 * Contraseña - Introducir la contraseña que desea el usuario. Campo obligatorio.
 
-![Registro](https://raw.githubusercontent.com/Mariaojruiz/Sibling-Rewiring/main/Documentaci%C3%B3n/Imagenes%20documentacion/_registro_boton.PNG) 
+![Registro](https://raw.githubusercontent.com/Mariaojruiz/Sibling-Rewiring/main/Documentaci%C3%B3n/Imagenes%20documentacion/_registro.PNG) 
 
 Por último encontramos el botón [REGISTRAR](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Login) que nos permite crear el usuario en la base de datos. 
 Si todo funciona correctamente, se creará un nuevo registro de la base de datos donde se encuentre este usuario para después poder acceder a la aplicación iniciando sesión. 
+
+![boton registro](https://raw.githubusercontent.com/Mariaojruiz/Sibling-Rewiring/main/Documentaci%C3%B3n/Imagenes%20documentacion/_registro_boton.png)
