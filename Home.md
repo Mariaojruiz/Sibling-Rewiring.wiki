@@ -8,11 +8,11 @@ Si hubiera alguna duda sobre la aplicación, aquí se encontrará la informació
 Mostramos los apartados de la guía. 
 
 
-- Página de inicio. 
+- [Página de inicio.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Inicio)
 - [Sobre la app.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Acerca-de-Sire)
 - [Barra de navegación.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Barra-Navegaci%C3%B3n) 
-- Login.
-- Registro.
+- [Login.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Login)
+- [Registro.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Registro)
 - Página de inicio de usuario. 
 - [Selección de opción aleatoria o por fichero.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Comienza-a-reorganizar) 
    - [Pantalla aleatoria.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Creaci%C3%B3n-aleatoria-de-la-red)
