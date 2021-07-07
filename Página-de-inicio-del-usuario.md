@@ -1,6 +1,7 @@
 # Página de inicio del usuario
 
 Una vez el usuario se ha registrado y ha entrado con sus datos correctamente, llegaremos a la siguiente pantalla. 
+![Inicio usuario](https://raw.githubusercontent.com/Mariaojruiz/Sibling-Rewiring/main/Documentaci%C3%B3n/Imagenes%20documentacion/_incio_usuario.PNG)
 
 En esta página encontraremos dos botones sobre los que podemos trabajar. 
 
