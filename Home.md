@@ -1,7 +1,6 @@
 Manual de usuario de SIRE
 ===
 
-__Manual de usuario__
 ![LOGO](https://raw.githubusercontent.com/Mariaojruiz/Sibling-Rewiring/main/Environment/sire/templates/App_images/Logo.PNG)
 
 Si hubiera alguna duda sobre la aplicación, aquí se encontrará la información necesaria. 
