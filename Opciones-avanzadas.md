@@ -11,4 +11,4 @@ En la página de opciones avanzadas se mostrarán distintos campos donde se debe
 -	Porcentaje de componente: Se debe introducir un número entre 0 y 100, este será el valor tomado como porcentaje de riesgo para el componente, el resto hasta 100 simbolizará el porcentaje por individuo al generar la solución. 
 
 
-Encontramos el botón CONTINUAR para llegar a la pantalla de resultados. 
+Encontramos el botón [CONTINUAR](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Resultados) para llegar a la pantalla de resultados. 
