@@ -15,11 +15,11 @@ Mostramos los apartados de la guía.
 - Registro.
 - Página de inicio de usuario. 
 - [Selección de opción aleatoria o por fichero.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Comienza-a-reorganizar) 
-   - Pantalla aleatoria.
-   - Pantalla de subida de fichero.
-- Selección de tipo de usuario. 
-   - Opciones avanzadas. 
-- Visualización de resultados. 
+   - [Pantalla aleatoria.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Creaci%C3%B3n-aleatoria-de-la-red)
+   - [Pantalla de subida de fichero.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Creaci%C3%B3n-de-la-red-usando-fichero)
+- [Selección de tipo de usuario.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Selecci%C3%B3n-tipo-procesado)
+   - [Opciones avanzadas.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Opciones-avanzadas)
+- [Visualización de resultados.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Resultados)
 - Pantalla ver ejemplos.
 - [Pantalla descarga](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Descarga).
 
