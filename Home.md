@@ -14,7 +14,7 @@ Mostramos los apartados de la guía.
 - Login.
 - Registro.
 - Página de inicio de usuario. 
-- Selección de opción aleatoria o por fichero. 
+- [Selección de opción aleatoria o por fichero.](https://github.com/Mariaojruiz/Sibling-Rewiring/wiki/Comienza-a-reorganizar) 
    - Pantalla aleatoria.
    - Pantalla de subida de fichero.
 - Selección de tipo de usuario. 
